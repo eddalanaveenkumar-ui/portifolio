@@ -1,0 +1,70 @@
+.github-contrib-section {
+  padding: 60px 0;
+  background: var(--background);
+}
+
+.github-contrib-inner {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+}
+
+.github-contrib-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.github-contrib-header h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.github-contrib-link {
+  font-size: 14px;
+  color: var(--primary);
+  font-weight: 500;
+  margin-left: 8px;
+  transition: color var(--transition-fast);
+}
+
+.github-contrib-link:hover {
+  color: var(--primary-light);
+}
+
+.github-contrib-graph {
+  width: 100%;
+  max-width: 800px;
+  overflow-x: auto;
+  padding: 8px 0;
+}
+
+.github-contrib-img {
+  width: 100%;
+  min-width: 700px;
+  border-radius: var(--radius-sm);
+  display: block;
+}
+
+.github-contrib-note {
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+@media (max-width: 768px) {
+  .github-contrib-inner {
+    padding: 20px;
+  }
+
+  .github-contrib-header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
